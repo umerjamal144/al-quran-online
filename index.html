@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القرآن الكريم</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="welcome-animation" id="welcome-animation">
+        <div class="welcome-content">
+            <div class="welcome-decoration"></div>
+            <p class="welcome-text">السلام عليكم</p>
+            <div class="welcome-decoration"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1 class="text-4xl">القرآن الكريم</h1>
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Landing Page -->
+        <div id="landing-page" class="landing-page">
+            <div class="landing-hero">
+                <div class="landing-particles" id="landing-particles"></div>
+                <h2 class="landing-title">القرآن الكريم</h2>
+                <p class="landing-subtitle">Begin your spiritual journey with the Holy Quran</p>
+                <div class="search-container home-search">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="home-search-input" class="search-input" placeholder="Search for surah...">
+                </div>
+            </div>
+
+            <div class="main">
+            <div class="quick-links">
+                <div class="quick-link" data-surah="1">
+                    <i class="fas fa-star"></i>
+                    <span>Al-Fatihah</span>
+                </div>
+                <div class="quick-link" data-surah="36">
+                    <i class="fas fa-heart"></i>
+                    <span>Yasin</span>
+                </div>
+                <div class="quick-link" data-surah="55">
+                    <i class="fas fa-gem"></i>
+                    <span>Ar-Rahman</span>
+                </div>
+                <div class="quick-link" data-surah="67">
+                    <i class="fas fa-crown"></i>
+                    <span>Al-Mulk</span>
+                </div>
+                
+                <div class="quick-link" data-surah="112">
+                    <i class="fas fa-certificate"></i>
+                    <span>Al-Ikhlas</span>
+                </div>
+            </div>
+            </div>
+            <div class="featured-verse">
+                <div class="verse-quote">
+                    <i class="quote-mark fas fa-quote-right"></i>
+                    <p class="verse-arabic">إِنَّ مَعَ الْعُسْرِ يُسْرًا</p>
+                    <p class="verse-translation">"Indeed, with hardship comes ease."</p>
+                    <p class="verse-reference">Surah Ash-Sharh (94:6)</p>
+                </div>
+            </div>
+            
+            <div id="surahs-loading" class="loading">
+                <div class="spinner"></div>
+            </div>
+            
+            <h3 class="section-title">
+                <span class="section-icon"><i class="fas fa-book-open"></i></span>
+                <span>Browse All Surahs</span>
+            </h3>
+            
+            <div class="surahs-grid" id="surahs-grid">
+                <!-- Surahs will be populated here -->
+            </div>
+        </div>
+
+        <!-- Surah View -->
+        <div id="surah-view" class="surah-view hidden">
+            <div class="surah-header">
+                <button class="back-button" id="back-button">
+                    
+                    Back to Surahs
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <div class="surah-title-wrapper">
+                    <h2 id="surah-title" class="surah-title"><span></span></h2>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="search-input" class="search-input" placeholder="Search in surah...">
+                </div>
+                <div class="control-buttons">
+                    <select id="reciter-select" class="reciter-select">
+                        <option value="ar.alafasy">Mishary Rashid Alafasy</option>
+                    </select>
+                    <button class="format-toggle" id="format-toggle">
+                        <i class="fas fa-list"></i>
+                        <span>Page View</span>
+                    </button>
+                    <button class="format-toggle text-format-btn" id="text-format-toggle">
+                        <i class="fas fa-book"></i>
+                        <span>Quranic Text</span>
+                    </button>
+                    <div class="zoom-controls">
+                        <button class="zoom-button" id="zoom-out" title="Zoom Out">
+                            <i class="fas fa-search-minus"></i>
+                        </button>
+                        <span id="zoom-level">100%</span>
+                        <button class="zoom-button" id="zoom-in" title="Zoom In">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                    <button class="play-button" id="play-pause">
+                        <i class="fas fa-play"></i>
+                        <span>Play</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <div id="loading" class="loading hidden">
+                        <div class="spinner"></div>
+                    </div>
+                    <div id="ayahs-container" class="ayahs-container"></div>
+                </div>
+            </div>
+</div>
+    </div>
+
+    <div class="audio-controls">
+        <div class="audio-info">
+            <span id="current-time">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+        <div class="progress-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <div class="audio-buttons">
+            <div class="navigation-controls">
+                <button id="prev-ayah" class="nav-button" title="Previous Ayah">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button id="back-10s" class="nav-button" title="Back 10 seconds">
+                    <i class="fas fa-backward"></i>
+                </button>
+                <button id="audio-play-pause" class="audio-play-pause">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button id="forward-10s" class="nav-button" title="Forward 10 seconds">
+                    <i class="fas fa-forward"></i>
+                </button>
+                <button id="next-ayah" class="nav-button" title="Next Ayah">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+            </div>
+            <div class="volume-control">
+                <i class="fas fa-volume-up"></i>
+                <input type="range" id="volume-slider" min="0" max="100" value="100">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
