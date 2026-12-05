@@ -46,5 +46,3 @@ al-quran-online/
 | Surah with translation | `https://api.alquran.cloud/v1/surah/{number}/ar.asad` |
 | Audio recitation | `https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/{number}.mp3` |
 
-
-
