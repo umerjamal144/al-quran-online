@@ -38,9 +38,5 @@ al-quran-online/
 └── README.md
 ```
 
-| Purpose | Endpoint |
-| --- | --- |
-| Surah list | `https://api.alquran.cloud/v1/surah` |
-| Surah with translation | `https://api.alquran.cloud/v1/surah/{number}/ar.asad` |
-| Audio recitation | `https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/{number}.mp3` |
+
 
