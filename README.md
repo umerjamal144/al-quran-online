@@ -38,8 +38,6 @@ al-quran-online/
 └── README.md
 ```
 
-## API Endpoints Used
-
 | Purpose | Endpoint |
 | --- | --- |
 | Surah list | `https://api.alquran.cloud/v1/surah` |
