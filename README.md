@@ -37,6 +37,3 @@ al-quran-online/
 ├── script.js     # Data fetching, rendering, search, audio and theme logic
 └── README.md
 ```
-
-
-
