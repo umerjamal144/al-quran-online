@@ -13,6 +13,10 @@ A responsive, user-friendly website for reading the Holy Quran, built with vanil
 - **Responsive design** — adapts to desktop, tablet and mobile screens.
 - **Welcome animation** — a short Arabic greeting on first load.
 
+## Live Demo
+
+https://alquran-online-kappa.vercel.app
+
 ## Getting Started
 
 No build step or dependencies are required.
