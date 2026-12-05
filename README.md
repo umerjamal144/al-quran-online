@@ -13,15 +13,6 @@ A responsive, user-friendly website for reading the Holy Quran, built with vanil
 - **Responsive design** — adapts to desktop, tablet and mobile screens.
 - **Welcome animation** — a short Arabic greeting on first load.
 
-## Tech Stack
-
-- HTML5 (semantic, `dir="rtl"`, Arabic language support)
-- CSS3 (custom properties, flexbox, grid, animations, responsive breakpoints)
-- Vanilla JavaScript (ES6+, Fetch API, DOM manipulation, `localStorage`)
-- [AlQuran Cloud API](https://alquran.cloud/api) for surah and ayah data
-- [Islamic Network CDN](https://cdn.islamic.network) for audio
-- Google Fonts (Amiri, Inter) and Font Awesome icons
-
 ## Getting Started
 
 No build step or dependencies are required.
@@ -55,8 +46,5 @@ al-quran-online/
 | Surah with translation | `https://api.alquran.cloud/v1/surah/{number}/ar.asad` |
 | Audio recitation | `https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/{number}.mp3` |
 
-## Author
 
-**Fatima Khalid** — 2024-AG-10839
-BS Information Technology, 5th Semester
-CS-513 Web Programming
+
